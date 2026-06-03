@@ -1,0 +1,77 @@
+{
+  "version": 10,
+  "files": {
+    "main.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "scraper.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "parser.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "storage.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "config.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "logger.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "data_cleaner.py": {
+      "name": "data_cleaner.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "scheduler.py": {
+      "name": "scheduler.py",
+      "module": "utils",
+      "status": "skipped",
+      "dependencies": [
+        "schedule"
+      ],
+      "failures": 2
+    },
+    "email_notifier.py": {
+      "name": "email_notifier.py",
+      "module": "utils",
+      "dependencies": [
+        "smtplib",
+        "email.mime.text"
+      ],
+      "status": "skipped",
+      "failures": 1
+    },
+    "cli_handler.py": {
+      "name": "cli_handler.py",
+      "module": "entrypoint",
+      "dependencies": [
+        "argparse"
+      ],
+      "status": "skipped",
+      "failures": 2
+    }
+  },
+  "last_updated": "2026-06-03T16:39:43.078202"
+}
